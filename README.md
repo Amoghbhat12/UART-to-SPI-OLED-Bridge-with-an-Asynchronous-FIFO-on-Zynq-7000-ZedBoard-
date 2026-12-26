@@ -19,3 +19,7 @@ iii)Conservative flags. full and empty may lag the true state by a couple of cyc
 iv)Handshaked display writes. The OLED controller holds sendDataValid until sendDone acknowledges, so one character always finishes before the next.
 
 
+## References
+C. E. Cummings, "Clock Domain Crossing (CDC) Design & Verification Techniques Using SystemVerilog," SNUG Boston 2008.
+
+C. E. Cummings, "Simulation and Synthesis Techniques for Asynchronous FIFO Design," SNUG San Jose 2002.
